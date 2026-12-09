@@ -87,7 +87,8 @@ Alternatif dengan kompilasi manual: `javac NamaFile.java` kemudian `java NamaCla
 
 ## 6. Screenshot Program
 
-![Screenshot keluaran program iteratif dan rekursif](Screenshot keluaran program iteratif.png)(Screenshot keluaran program rekursif.png)
+![Screenshot keluaran program iteratif](Screenshotkeluaranprogramiteratif.png)
+![Screenshot keluaran program rekursif](Screenshotkeluaranprogramrekursif.png)
 
 *Gambar 1. Keluaran program iteratif dan rekursif untuk FPB(252, 105).*
 
