@@ -75,12 +75,6 @@ java algoritmaFpbIteratif.java
 java algoritmaFpbRekursif.java
 ```
 
-**Program benchmark** (menghasilkan data CSV untuk tabel dan grafik)
-
-```
-java Benchmark.java > bench.csv
-```
-
 Alternatif dengan kompilasi manual: `javac NamaFile.java` kemudian `java NamaClass`. Benchmark mengukur waktu rata-rata 2.000.000 panggilan per titik data setelah pemanasan (warm-up) JIT.
 
 ## 6. Screenshot Program
