@@ -14,8 +14,6 @@ Laporan Tugas Analisis Algoritma
 | 2 | 108082500001 | Mochamad Revaldo Brilliansyah | Implementasi versi rekursif, analisis T(n) rekursif, screenshot program |
 | 3 | 108082500013 | I Putu Ade Rangga Putra | Implementasi versi iteratif, analisis T(n) iteratif, penulisan cara menjalankan program |
 
-*Catatan: pembagian kontribusi di atas bersifat usulan; sesuaikan dengan pembagian kerja kelompok yang sebenarnya.*
-
 ## 3. Deskripsi Studi Kasus
 
 Studi kasus yang dipilih adalah pencarian **Faktor Persekutuan Terbesar (FPB)** dari dua bilangan bulat positif a dan b, yaitu bilangan bulat terbesar yang membagi habis keduanya. Contoh: FPB(252, 105) = 21.
@@ -90,8 +88,6 @@ Alternatif dengan kompilasi manual: `javac NamaFile.java` kemudian `java NamaCla
 ![Screenshot keluaran program iteratif](Screenshotkeluaranprogramiteratif.png)
 ![Screenshot keluaran program rekursif](Screenshotkeluaranprogramrekursif.png)
 
-*Gambar 1. Keluaran program iteratif dan rekursif untuk FPB(252, 105).*
-
 Kedua versi menghasilkan nilai yang sama, yaitu **21**.
 
 ## 7. Tabel dan Grafik Running Time
@@ -111,11 +107,7 @@ Pengujian worst case memakai pasangan bilangan Fibonacci berurutan (a, b) = (F(k
 | 41 | 267.914.296 | 165.580.141 | 40 | 40 | 154.7 | 108.3 |
 | 45 | 1.836.311.903 | 1.134.903.170 | 44 | 44 | 169.1 | 123.5 |
 
-*Waktu adalah rata-rata per panggilan. Data lengkap ada pada file `bench.csv`.*
-
 ![Grafik running time worst case dan jumlah langkah](grafik_running_time.png)
-
-*Gambar 2. Kiri: running time worst case (ns) terhadap n. Kanan: jumlah langkah terhadap n, dibandingkan kurva teoritis log_φ(n).*
 
 ## 8. Tabel Kelas Kompleksitas
 
