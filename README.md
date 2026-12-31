@@ -91,8 +91,12 @@ Benchmark menghasilkan `hasil_uji.csv` dan `grafik.png`. Waktu diambil sebagai m
 
 ## 6. Screenshot Program
 
-![Screenshot keluaran Linear Search](screenshot-linear.png)
-![Screenshot keluaran Binary Search](screenshot-binary.png)
+Screenshot keluaran Linear Search
+<img width="459" height="469" alt="image" src="https://github.com/user-attachments/assets/76f3b7fc-4bba-47ad-b858-3cb7f028b3d9" />
+
+Screenshot keluaran Binary Search
+<img width="493" height="468" alt="image" src="https://github.com/user-attachments/assets/a6bf5acb-92f1-4490-9ce7-30ec12383c04" />
+
 
 Kedua algoritma menampilkan kumpulan data yang sama untuk kata kunci yang sama. Yang berbeda adalah urutan tampil dan jumlah perbandingannya.
 
